@@ -1,0 +1,4 @@
+Model,Optimizer,Loss,Dice,IoU,Precision,Recall,F1_Score,Inference_ms
+MobileNetV2_UNet_Stage1,Adam (lr=1e-3),BCE + Dice Loss,0.5352,0.3654,0.3902,0.8514,0.5352,241.4
+MobileNetV2_UNet_FineTuned,"Adam (lr=1e-4, Fine-Tuned)",BCE + Dice Loss,0.4752,0.3117,0.3223,0.9043,0.4752,241.5
+Baseline_UNet,Adam (lr=1e-3),Binary Cross-Entropy,0.3497,0.2119,0.2539,0.5617,0.3497,119.54

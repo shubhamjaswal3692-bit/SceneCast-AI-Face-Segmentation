@@ -1,0 +1,25 @@
+{
+  "total_images": 409,
+  "target_size": "256x256",
+  "total_faces_annotated": 1132,
+  "avg_faces_per_image": 2.77,
+  "max_faces_in_scene": 16,
+  "avg_face_coverage_pct": 12.76,
+  "avg_orig_width": 1022.4,
+  "avg_orig_height": 669.8,
+  "faces_distribution": {
+    "1": 145,
+    "2": 95,
+    "3": 44,
+    "4": 56,
+    "5": 27,
+    "6": 24,
+    "7": 7,
+    "8": 2,
+    "9": 3,
+    "10": 2,
+    "11": 2,
+    "12": 1,
+    "16": 1
+  }
+}
